@@ -3,6 +3,8 @@ import random
 comp_number = 0
 user_number = 0
 
+count_tries = 0
+
 left_side = 0
 right_side = 0
 
@@ -50,6 +52,8 @@ while user_number != comp_number:
         except:
             print("Ошибка ввода. Ты ввел не число")
 
+    count_tries += 1
+
     if user_number > comp_number:
         print("Введите поменьше")
         right_side = user_number - 1
@@ -57,4 +61,14 @@ while user_number != comp_number:
         print("Введите побольше")
         left_side = user_number + 1
 
-print("Поздравляю вы угадали!!")
+print("Поздравляю ты угадал!!")
+print(f"На отгадывание ты затратил {count_tries} попыток")
+
+if count_tries>=1 and count_tries<=5:
+    print("Твоя оценка - гений")
+elif count_tries>=6 and count_tries<=10:
+    print("Твоя оценка - профи")
+elif count_tries>=11 and count_tries<=15:
+    print("Твоя оценка - среднячок")
+else:
+    print("Тебе надо тренироваться лучше")
