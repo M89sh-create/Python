@@ -8,6 +8,9 @@ square = 0
 number1 = int(input("Введите 1 число: "))
 number2 = int(input("Введите 2 число: "))
 
+if number1>number2:
+    print("Введите 1 число, меньше  второго")
+
 while number1<=number2:
     square = number1 **2
     sum += square
